@@ -1,3 +1,14 @@
 spring:
   application:
     name: product-service
+  data:
+    mongodb:
+      uri: mongodb://root:password@localhost:27017/product-service?authSource=admin
+
+server:
+  port: 2000
+  servlet:
+    context-path: /product-service
+
+
+
